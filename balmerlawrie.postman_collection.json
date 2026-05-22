@@ -1,0 +1,250 @@
+{
+  "info": {
+    "_postman_id": "78e939e6-5492-43a1-85da-4ef08c021b70",
+    "name": "balmerlawrie",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40724794"
+  },
+  "item": [
+    {
+      "name": "http://74.225.130.20:8089/notesheet/createpdfnote?workitemId=1&processInstanceId=e-Notes-000000000010-process",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://74.225.130.20:8080/balmerrestservice/notesheet/createpdfnote?workitemId=1&processInstanceId=MQmanagement-00000000102-process",
+          "protocol": "http",
+          "host": [
+            "74",
+            "225",
+            "130",
+            "20"
+          ],
+          "port": "8080",
+          "path": [
+            "balmerrestservice",
+            "notesheet",
+            "createpdfnote"
+          ],
+          "query": [
+            {
+              "key": "workitemId",
+              "value": "1"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "MQmanagement-00000000102-process"
+            }
+          ]
+        },
+        "description": "Generated from cURL: curl --location --request POST 'http://localhost:8080/notesheet/createpdfnote?workitemId=1&processInstanceId=e-Notes-000000000010-process'"
+      },
+      "response": []
+    },
+    {
+      "name": "local",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://127.0.0.1:8089/notesheet/createpdfnote?workitemId=1&processInstanceId=e-Notes-000000000050-process",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8089",
+          "path": [
+            "notesheet",
+            "createpdfnote"
+          ],
+          "query": [
+            {
+              "key": "workitemId",
+              "value": "1"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "e-Notes-000000000050-process"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://localhost:8080/wi/attributefetch",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:8080/wi/attributefetch?processInstanceId=&workitemId=1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "8080",
+          "path": [
+            "wi",
+            "attributefetch"
+          ],
+          "query": [
+            {
+              "key": "processInstanceId",
+              "value": ""
+            },
+            {
+              "key": "workitemId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "http://74.225.130.20:8080/balmerrestservice/notesheet/createpdfnote?workitemId=1&processInstanceId=e-Notes-000000000050-process",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://74.225.130.20:8080/balmerrestservice/notesheet/createpdfnote?workitemId=1&processInstanceId=e-Notes-000000000050-process",
+          "protocol": "http",
+          "host": [
+            "74",
+            "225",
+            "130",
+            "20"
+          ],
+          "port": "8080",
+          "path": [
+            "balmerrestservice",
+            "notesheet",
+            "createpdfnote"
+          ],
+          "query": [
+            {
+              "key": "workitemId",
+              "value": "1"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "e-Notes-000000000050-process"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UAT-pdf",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://10.99.87.11:8080/balmerrestservice/notesheet/createpdfnote?workitemId=1&processInstanceId=e-Notes-000000000208-process",
+          "protocol": "http",
+          "host": [
+            "10",
+            "99",
+            "87",
+            "11"
+          ],
+          "port": "8080",
+          "path": [
+            "balmerrestservice",
+            "notesheet",
+            "createpdfnote"
+          ],
+          "query": [
+            {
+              "key": "workitemId",
+              "value": "1"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "e-Notes-000000000208-process"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "New Request",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n  \"userName\": \"supervisor\",\r\n  \"password\": \"Sedin@123456\"\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://74.225.130.20:8080/balmerrestservice/login-wmConnectCabinet",
+          "protocol": "http",
+          "host": [
+            "74",
+            "225",
+            "130",
+            "20"
+          ],
+          "port": "8080",
+          "path": [
+            "balmerrestservice",
+            "login-wmConnectCabinet"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "prod",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://10.99.87.10:8080/balmerrestservice/notesheet/createpdfnote?workitemId=1&processInstanceId=",
+          "protocol": "http",
+          "host": [
+            "10",
+            "99",
+            "87",
+            "10"
+          ],
+          "port": "8080",
+          "path": [
+            "balmerrestservice",
+            "notesheet",
+            "createpdfnote"
+          ],
+          "query": [
+            {
+              "key": "workitemId",
+              "value": "1"
+            },
+            {
+              "key": "processInstanceId",
+              "value": ""
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "UAT legal",
+      "request": {
+        "method": "GET",
+        "header": []
+      },
+      "response": []
+    }
+  ]
+}

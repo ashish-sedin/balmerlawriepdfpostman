@@ -1,0 +1,559 @@
+{
+  "info": {
+    "_postman_id": "c024e0df-35e6-4791-ae18-a9b46306b0a7",
+    "name": "newgen",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40724794"
+  },
+  "item": [
+    {
+      "name": "WMConnect",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "password",
+            "value": "Sedin@123456",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WMConnect/?engineName=fosasoft&userName=padmin&UserExist=N",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WMConnect",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft"
+            },
+            {
+              "key": "userName",
+              "value": "padmin"
+            },
+            {
+              "key": "UserExist",
+              "value": "N"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WFUploadWorkItem",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "-851530508",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"WFUploadWorkItem_Input\": {\r\n        \"Option\": \"WFUploadWorkItem\",\r\n        \"EngineName\": \"fosasoft\",\r\n        \"SessionId\": -851530508,\r\n        \"ProcessDefId\": 12,\r\n        \"QueueId\": 19,\r\n        \"InitiateAlso\":\"N\",\r\n        \"UserDefVarFlag\": \"Y\",\r\n        \"Attributes\": {\r\n            \"dmdecision\":\"approve\"\r\n        }\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WFUploadWorkItem/",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WFUploadWorkItem",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft",
+              "disabled": true
+            },
+            {
+              "key": "processDefId",
+              "value": "2059",
+              "disabled": true
+            },
+            {
+              "key": "initiateFromActivityId",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "attributes",
+              "value": "",
+              "disabled": true
+            },
+            {
+              "key": "documents",
+              "value": "",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMGetWorkItem",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "1240947569",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WMGetWorkItem/?engineName=fosasoft&processInstanceId=office-0000000008-process&workitemId=1",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WMGetWorkItem",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "office-0000000008-process"
+            },
+            {
+              "key": "workitemId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMCompleteWorkitem",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "-2065326488",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WMCompleteWorkitem/?engineName=fosasoft&processInstanceId=DMS-0000000033-process&workitemId=1",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WMCompleteWorkitem",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "DMS-0000000033-process"
+            },
+            {
+              "key": "workitemId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMFetchWorkList",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "1912147512",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WMFetchWorkList/?engineName=fosasoft&queueId=12",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WMFetchWorkList",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft"
+            },
+            {
+              "key": "queueId",
+              "value": "12"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMFetchWorkItemAttributes",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "SessionID",
+            "value": "-1327084508",
+            "type": "text"
+          },
+          {
+            "key": "processInstanceId",
+            "value": "e-Notes-000000000134-process",
+            "type": "text"
+          },
+          {
+            "key": "WorkItemId",
+            "value": "1",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\"?>\r\n<WMGetWorkItemAttributeValue_Input>\r\n    <Option>WMGetWorkItemAttributeValue</Option>\r\n    <EngineName>balmerlawrie</EngineName>\r\n    <SessionID>-1327084508</SessionID>\r\n    <ProcessInstanceId>e-Notes-000000000134-process</ProcessInstanceId>\r\n    <WorkItemID>1</WorkItemID>\r\n    <Attributes></Attributes>\r\n</WMGetWorkItemAttributeValue_Input>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://10.99.87.11:8080/iBPSRestFulWebServices/ibps/Restful/balmerlawrie/WMFetchWorkItemAttributes/?processInstanceId=e-Notes-000000000134-process&WorkItemId=1",
+          "protocol": "http",
+          "host": [
+            "10",
+            "99",
+            "87",
+            "11"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "balmerlawrie",
+            "WMFetchWorkItemAttributes",
+            ""
+          ],
+          "query": [
+            {
+              "key": "SessionID",
+              "value": "-363363365",
+              "type": "text",
+              "disabled": true
+            },
+            {
+              "key": "processInstanceId",
+              "value": "e-Notes-000000000134-process",
+              "type": "text"
+            },
+            {
+              "key": "WorkItemId",
+              "value": "1",
+              "type": "text"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMUnlockWorkitem",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "726439510",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WMUnlockWorkitem/?engineName=fosasoft&processInstanceId=office-0000000003-process&workitemId=1",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WMUnlockWorkitem",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft"
+            },
+            {
+              "key": "processInstanceId",
+              "value": "office-0000000003-process"
+            },
+            {
+              "key": "workitemId",
+              "value": "1"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WFSetAttributes",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "2140639772",
+            "type": "text"
+          }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "<WFSetAttributes_Input>\r\n    <UserDefVarFlag>Y</UserDefVarFlag>\r\n    <ActivityId>1</ActivityId>\r\n    <Attributes>\r\n        <division>SBU</division>\r\n    </Attributes>\r\n    <ProcessDefId>3</ProcessDefId>\r\n    <Option>WFSetAttributes</Option>\r\n    <ProcessInstanceId>office-0000000010-process</ProcessInstanceId>\r\n    <SessionId>520929884</SessionId>\r\n    <EngineName>fosasoft</EngineName>\r\n    <WorkitemId>1</WorkitemId>\r\n</WFSetAttributes_Input>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WFSetAttributes/?engineName=fosasoft",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WFSetAttributes",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "fosasoft"
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMDisconnect",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "sessionId",
+            "value": "504273408",
+            "type": "text"
+          }
+        ],
+        "url": {
+          "raw": "http://127.0.0.1:8080/iBPSRestFulWebServices/ibps/Restful/TrainingDB/WMDisconnect/?engineName=TrainingDB&userName=padmin",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "TrainingDB",
+            "WMDisconnect",
+            ""
+          ],
+          "query": [
+            {
+              "key": "engineName",
+              "value": "TrainingDB"
+            },
+            {
+              "key": "userName",
+              "value": "padmin"
+            },
+            {
+              "key": "UserExist",
+              "value": "N",
+              "disabled": true
+            }
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMGetWorkitemDataExt",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\"?>\r\n<WFGetWorkitemDataExt_Input>\r\n    <Option>WFGetWorkitemDataExt</Option>\r\n    <EngineName>fosasoft</EngineName>\r\n    <SessionId>1240947569</SessionId>\r\n    <ArchiveSearch>Y</ArchiveSearch>\r\n    <ProcessInstanceId>office-0000000009-process</ProcessInstanceId>\r\n    <WorkitemId>1</WorkitemId>\r\n    <QueueId>-1</QueueId>\r\n    <QueueType></QueueType>\r\n    <DocOrderBy>RevisedDateTime</DocOrderBy>\r\n    <DocSortOrder>A</DocSortOrder>\r\n    <ObjectPreferenceList>W,D</ObjectPreferenceList>\r\n    <GenerateLog>Y</GenerateLog>\r\n    <ZipBuffer>N</ZipBuffer>\r\n    <UserDefVarFlag>Y</UserDefVarFlag>\r\n</WFGetWorkitemDataExt_Input>",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WFGetWorkitemDataExt/",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WFGetWorkitemDataExt",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMReassignWorkitem",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": "http://20.10.2.72:8080/iBPSRestFulWebServices/ibps/Restful/fosasoft/WMReassignWorkitem/",
+          "protocol": "http",
+          "host": [
+            "20",
+            "10",
+            "2",
+            "72"
+          ],
+          "port": "8080",
+          "path": [
+            "iBPSRestFulWebServices",
+            "ibps",
+            "Restful",
+            "fosasoft",
+            "WMReassignWorkitem",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "WMDisconnect",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "url": {
+          "raw": ""
+        }
+      },
+      "response": []
+    }
+  ]
+}

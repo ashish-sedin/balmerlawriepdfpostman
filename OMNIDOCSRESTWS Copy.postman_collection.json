@@ -1,0 +1,186 @@
+{
+  "info": {
+    "_postman_id": "af80ddb9-2e50-4e39-a132-e999cb621746",
+    "name": "OMNIDOCSRESTWS Copy",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "40724794"
+  },
+  "item": [
+    {
+      "name": "NGOConnectCabinet",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"NGOExecuteAPIBDO\": {\r\n        \"inputData\": {\r\n            \"NGOConnectCabinet_Input\": {\r\n                \"Option\": \"NGOConnectCabinet\",\r\n                \"UserExist\": \"N\",\r\n                \"CabinetName\": \"TrainingDB\",\r\n                \"UserName\": \"supervisor\",\r\n                \"UserPassword\": \"supervisor351\",\r\n                \"locale\": \"en_US\"\r\n            }\r\n        },\r\n        \"base64Encoded\": \"N\",\r\n        \"locale\": \"en_US\"\r\n    }\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8080/OmniDocsRestWS/rest/services/executeAPIJSON",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "OmniDocsRestWS",
+            "rest",
+            "services",
+            "executeAPIJSON"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "NGOAddFolder",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"NGOExecuteAPIBDO\": { \"inputData\": {\r\n\"NGOConnectCabinet_Input\": { \"Option\": \"NGOAddFolder\", \"CabinetName\": \"TrainingDB\",  \"UserDBId\": \"-991571846\" , \"Folder\": { \"ParentFolderIndex\" : \"0\" , \"FolderName\" : \"Temp2\", \"CreationDateTime\" : \"\" , \"AccessType\" : \"S\" , \"ImageVolumeIndex\" : \"\" , \"FolderType\" : \"G\" , \"Location\" : \"G\" , \"Comment\" : \"\" , \"Owner\" : \"\" , \"LogGeneration\" : \"Y\" , \"EnableFtsFlag\" : \"Y\" , \"DuplicateName\" : \"Y\"  }\r\n}\r\n},\r\n\"base64Encoded\": \"N\", \"locale\": \"en_US\"\r\n}\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8080/OmniDocsRestWS/rest/services/executeAPIJSON",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "OmniDocsRestWS",
+            "rest",
+            "services",
+            "executeAPIJSON"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "NGOGetFolder",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n\"NGOExecuteAPIBDO\": { \"inputData\": {\r\n\"NGOGetFolderIdForName_Input\": { \"Option\": \"NGOGetFolderIdForName\", \"CabinetName\": \"TrainingDB\",  \"UserDBId\": \"-1316412823\" , \"FolderName\": \"Temp2\", \"ParentFolderIndex\" : \"0\"\r\n}\r\n},\r\n\"base64Encoded\": \"N\", \"locale\": \"en_US\"\r\n}\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8080/OmniDocsRestWS/rest/services/executeAPIJSON",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "OmniDocsRestWS",
+            "rest",
+            "services",
+            "executeAPIJSON"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "NGOAddDocument",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "NGOAddDocumentBDO",
+              "value": "{\n\"NGOAddDocumentBDO\": { \"cabinetName\": \"TrainingDB\", \"folderIndex\": \"29795\", \"documentName\": \"Demo Doc\", \"userDBId\": \"-684769007\",\n\"volumeId\": \"1\",\n\"accessType\": \"S\",\n\"createdByAppName\": \"jpg\", \n\"enableLog\": \"Y\",\n\"versionFlag\": \"\",\n\"textAlsoFlag\": \"\",\n\"ownerType\": \"U\",\n\"ownerIndex\": \"\",\n\"nameLength\": \"\", \"thumbNailFlag\": \"N\", \"imageData\": \"\",\n\"encrFlag\": \"N\", \"passAlgoType\": \"\", \"userName\": \"\",\n\"userPassword\": \"\", \"comment\": \"This is a demo document\", \"locale\": \"en_US\"\n}\n}",
+              "type": "text"
+            },
+            {
+              "key": "file",
+              "type": "file",
+              "src": "/C:/Users/csadmin/Pictures/2. Income Proof.jpg"
+            }
+          ]
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8080/OmniDocsRestWS/rest/services/addDocumentJSON",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "OmniDocsRestWS",
+            "rest",
+            "services",
+            "addDocumentJSON"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "getDoclist",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "<?xml version=\"1.0\"?>\r\n\r\n<NGOGetDocumentListExt_Input>\r\n\r\n<Option>NGOGetDocumentListExt</Option>\r\n\r\n<CabinetName>TrainingDB</CabinetName>\r\n\r\n<UserDBId>745148124</UserDBId>\r\n\r\n<CurrentDateTime>1999-10-30 14:47:42.0</CurrentDateTime>\r\n\r\n<FolderIndex>583</FolderIndex>\r\n\r\n<DocumentIndex>0</DocumentIndex>// specify docindex to get all linked documents\r\n\r\n<PreviousIndex>0</PreviousIndex>// Index of last record\r\n\r\n<LastSortField></LastSortField>// value of last sorted field\r\n\r\n<StartPos>0</StartPos>\r\n\r\n<NoOfRecordsToFetch>10</NoOfRecordsToFetch>\r\n\r\n<OrderBy>2</OrderBy>(ask for details)\r\n\r\n<SortOrder>A</SortOrder>\r\n\r\n<DataAlsoFlag>N</DataAlsoFlag>\r\n\r\n<ReferenceFlag></ReferenceFlag>\r\n\r\n<PreviousRefIndex>0</PreviousRefIndex>.\r\n\r\n<LastRefField></LastRefField>\r\n\r\n<RefOrderBy>2</RefOrderBy>(ask for details)\r\n\r\n<RefSortOrder>A</RefSortOrder>\r\n\r\n<NoOfReferenceToFetch>10</NoOfReferenceToFetch>\r\n\r\n<RecursiveFlag>Y</RecursiveFlag> //Yes or No\r\n\r\n<DocumentType>A</DocumentType>\r\n\r\n<LinkDocFlag>Y</LinkDocFlag>\r\n\r\n<AnnotationFlag>Y</AnnotationFlag>\r\n\r\n<ThumbNailAlsoFlag>Y</ThumbNailAlsoFlag>\r\n\r\n</NGOGetDocumentListExt_Input>\r\n",
+          "options": {
+            "raw": {
+              "language": "xml"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://127.0.0.1:8080/OmniDocsRestWS/rest/services/executeAPIJSON",
+          "protocol": "http",
+          "host": [
+            "127",
+            "0",
+            "0",
+            "1"
+          ],
+          "port": "8080",
+          "path": [
+            "OmniDocsRestWS",
+            "rest",
+            "services",
+            "executeAPIJSON"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}
